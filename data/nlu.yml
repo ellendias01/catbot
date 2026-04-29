@@ -1,0 +1,62 @@
+﻿version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - miau
+    - ei
+    - hello
+
+- intent: despedida
+  examples: |
+    - tchau
+    - até mais
+    - sair
+    - fim
+    - adeus
+    - bye
+
+- intent: curiosidade
+  examples: |
+    - curiosidade
+    - fato
+    - me conta algo
+    - curiosidade sobre gato
+    - quero saber
+    - conta uma curiosidade
+    - uma curiosidade
+    - me conte um fato
+    - fala uma curiosidade
+
+- intent: proximo_fato
+  examples: |
+    - próximo
+    - proximo
+    - outro
+    - mais um
+    - continua
+    - sim
+    - quero outra
+    - sim quero
+    - próxima
+    - outra
+    - mais
+    - pode ser
+
+- intent: gostei
+  examples: |
+    - gostei
+    - legal
+    - interessante
+    - que legal
+    - adorei
+    - muito bom
+
+- intent: ajuda
+  examples: |
+    - ajuda
+    - o que fazer
+    - comandos
+    - socorro

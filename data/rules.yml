@@ -1,0 +1,33 @@
+version: "3.1"
+
+rules:
+
+- rule: saudacao
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+
+- rule: dar curiosidade
+  steps:
+  - intent: curiosidade
+  - action: action_dar_curiosidade
+
+- rule: proximo fato
+  steps:
+  - intent: proximo_fato
+  - action: action_proximo_fato
+
+- rule: ajuda
+  steps:
+  - intent: ajuda
+  - action: utter_ajuda
+
+- rule: despedida
+  steps:
+  - intent: despedida
+  - action: utter_despedida
+
+- rule: gostei
+  steps:
+  - intent: gostei
+  - action: utter_mais_curiosidades

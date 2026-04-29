@@ -1,0 +1,22 @@
+version: "3.1"
+
+stories:
+
+- story: usuario pede curiosidade
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao
+  - intent: curiosidade
+  - action: action_dar_curiosidade
+
+- story: usuario pede proxima curiosidade
+  steps:
+  - intent: proximo_fato
+  - action: action_proximo_fato
+
+- story: usuario gosta e quer mais
+  steps:
+  - intent: gostei
+  - action: utter_mais_curiosidades
+  - intent: proximo_fato
+  - action: action_proximo_fato

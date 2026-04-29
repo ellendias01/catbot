@@ -1,0 +1,49 @@
+﻿version: "3.1"
+
+intents:
+  - saudacao
+  - despedida
+  - curiosidade
+  - proximo_fato
+  - gostei
+  - ajuda
+
+slots:
+  ultimo_indice:
+    type: float
+    initial_value: 0
+    mappings:
+      - type: custom
+        action: action_dar_curiosidade
+        value: "curiosidade"
+      - type: custom
+        action: action_proximo_fato
+        value: "proximo_fato"
+        
+responses:
+  utter_saudacao:
+    - text: "🐱 Miau! Sou o CatBot!\n\nQuer ouvir curiosidades sobre gatos?\nDiga: 'curiosidade'"
+
+  utter_ajuda:
+    - text: |
+        🐱 Comandos:
+        • "curiosidade" - ouvir uma curiosidade
+        • "próximo" - próxima curiosidade
+        • "gostei" - registrar que gostou
+        • "tchau" - sair
+
+  utter_mais_curiosidades:
+    - text: "🐱 Ótimo! Diga 'curiosidade' ou 'próximo' para continuar!"
+
+  utter_gostei:
+    - text: "🐱 Que bom que gostou! 🎉\n\nQuer ouvir outra? Diga 'próximo'"
+
+  utter_despedida:
+    - text: "🐱 Miau! Volte sempre para mais curiosidades! 👋"
+
+  utter_nao_entendi:
+    - text: "😿 Não entendi. Diga 'curiosidade', 'próximo', 'gostei' ou 'tchau'"
+
+actions:
+  - action_dar_curiosidade
+  - action_proximo_fato
